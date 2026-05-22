@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Control de Producción Semanal</title>
+</head>
+<body>
+    <table border="1">
+        <thead>
+            <tr>
+                <th colspan="2">
+                Sistema de Control de Producción Semanal
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Dimension Dias</td>
+                <td>
+                    <select id="id-select-dias">
+                        <option value="5" selected>5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <button id="id-btn-cargar-produccion">Cargar Produccion</button>
+                </td>
+            </tr>
+
+            <tr>
+                <td> 
+                    <button id="id-btn-presentar-produccion">Presentar Produccion</button>
+                </td>
+                <td>
+                    <textarea id="id-txt-presentar-produccion" rows="2" cols="30" readonly></textarea>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <button id="id-btn-produccion-total">Produccion Total</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-produccion-total" readonly>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <button id="id-btn-mayor-produccion">Mayor Produccion</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-mayor-produccion" readonly>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <button id="id-btn-menor-produccion">Menor Produccion</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-menor-produccion" readonly>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <button id="id-btn-promedio-semanal">Promedio Semanal</button>
+                </td>
+                <td>
+                    <input type="text"  id="id-txt-promedio-semanal" readonly>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <button id="id-btn-superior">Días superiores al promedio</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-supeior" readonly>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <button id="id-btn-critica">Días con producción crítica</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-critica" readonly>
+                </td>
+            </tr>
+
+            <tr>
+                <td>
+                    <button id="id-btn-repetida">Producción repetida</button>
+                </td>
+                <td>
+                    <input type="text" id="id-txt-repetida" readonly>
+                </td>
+            </tr>
+        </tbody>
+        <tfoot></tfoot>
+    </table>
+    <script src="./js/app.js "></script>
+</body>
+</html>
